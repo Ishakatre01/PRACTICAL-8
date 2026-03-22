@@ -1,0 +1,72 @@
+<html>
+
+<head>
+
+<title>Practical No- 08</title>
+
+<link rel="stylesheet" href="Isha PRA-08.css">
+
+</head>
+
+<body>
+
+<div class="IK">
+
+<h2>Image Gallery</h2>
+
+<img src="https://static.wikia.nocookie.net/neoencyclopedia/images/4/44/HarryPotter5poster.jpg/revision/latest?cb=20121121021021" alt="i">
+
+<img src="https://upload.wikimedia.org/wikipedia/en/5/5e/Ron_Weasley_poster.jpg" alt="s">
+
+<img src="https://contentful.harrypotter.com/usf1vwtuqyxm/5REMWpU9bySwaeUKiQiAmY/d379830236da36ebcda3157828701eee/hermione_DA.jpg" alt="h">
+
+ <img src="https://contentful.harrypotter.com/usf1vwtuqyxm/toxlayPDePtX8yx2wvWun/b65f6acd9087031b1ff39461d8f22d0a/severus-snape_2_1800x1248.png" alt="a">
+
+<img src="https://i.pinimg.com/564x/fe/ed/86/feed86ce59a55d1cdb8c526f4f342f48.jpg" alt="k">
+
+</div>
+
+</body>
+
+</html>
+
+body {
+align:center;
+
+background: linear-gradient(to right, black, white);
+
+margin:20px;
+
+padding: 10px;
+
+align:center;
+
+}
+
+.IK h2{
+
+color:red;
+
+align:center;
+
+}
+
+.IK img{
+
+height:100;
+
+width: 100;
+
+margin:10px;
+
+padding: 10px;
+
+border-radius: 10px;
+
+align:center;
+
+} .IK img:hover{
+
+transform: scale(1.1);
+
+}
